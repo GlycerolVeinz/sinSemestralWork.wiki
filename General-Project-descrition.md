@@ -20,9 +20,11 @@ The SINners project is designed to modernize and revolutionize the strip club in
   
 **Key Risks**:  
 - **User anonymity breach**: Advanced encryption and strict privacy protocols, making its more appealing and convincing for any user
-- **Legal challenges**: Making it standard practice to involve -----  
+- **Legal challenges**: Making it standard practice to involve  local legal experts at every crucial step of development of new features 
 - **Client misbehavior**: Rating system and user blocking options
 - **Reluctance to adopt digital payments**: Option for cash payments through clubs reception
 
 **Financial Outlook**:  
 Projections show growth in transactions over 5 years, with profitability expected from the third year under realistic and optimistic scenarios.
+![image](https://github.com/user-attachments/assets/6e7a3c2d-ea6b-4f8d-9aeb-9b92241266a4)
+
