@@ -1,4 +1,4 @@
-### Project SINners: Revolutionizing the Stripper Experience
+# Project SINners: Revolutionizing the Stripper Experience
 
 ## Overview:  
 The SINners project is designed to modernize and revolutionize the strip club industry through a digital platform. This platform discreetly connects clients with performers and clubs, offering anonymity and convenience for users. The project aims to modernize the industry and reduce the stigma associated with it and as a result provide more safety for workers.
